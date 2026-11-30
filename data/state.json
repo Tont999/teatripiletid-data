@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T13:02:12+00:00",
+  "generated_at": "2026-11-30T15:00:08+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -36,8 +36,8 @@
           "datetime_str": "30.11",
           "iso_datetime": "2026-11-30T00:00:00",
           "venue": null,
-          "ticket_url": "https://www.draamateater.ee/mangukava/",
-          "ticket_status": null,
+          "ticket_url": "https://www.piletimaailm.com/performances/153725/buy?lang=et",
+          "ticket_status": "available",
           "price_range": null
         },
         {
@@ -60,16 +60,6 @@
       "scraped_ok": true,
       "error": null,
       "shows": [
-        {
-          "id": "linnateater:tallinna-linnateater-kirjandust-nava-festivalil:2026-09-11T00:00:00",
-          "title": "Tallinna Linnateater Kirjandustänava festivalil",
-          "datetime_str": "11.09.2026",
-          "iso_datetime": "2026-09-11T00:00:00",
-          "venue": null,
-          "ticket_url": "https://linnateater.ee/tallinna-linnateater-kirjandustanava-festivalil/",
-          "ticket_status": null,
-          "price_range": null
-        },
         {
           "id": "linnateater:petajate-info-ritus-tallinna-linnateatris:2026-09-16T00:00:00",
           "title": "Õpetajate infoüritus Tallinna Linnateatris",
@@ -118,6 +108,16 @@
           "venue": null,
           "ticket_url": "https://linnateater.ee/lahkus-mart-kubo/",
           "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "linnateater:piletid-l-hevad-m-ki-7-detsembril-kell-11-00:2027-00-11T00:00:00",
+          "title": "Piletid lähevad müüki 7. detsembril kell 11.00!",
+          "datetime_str": "11.00",
+          "iso_datetime": "2027-00-11T00:00:00",
+          "venue": null,
+          "ticket_url": "https://linnateater.ee/mangukava/",
+          "ticket_status": "available",
           "price_range": null
         },
         {
