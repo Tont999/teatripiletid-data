@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:00:08+00:00",
+  "generated_at": "2026-12-01T22:20:31+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -11,16 +11,6 @@
       "error": null,
       "shows": [
         {
-          "id": "draamateater:draamateater-pakub-t-d-turundusjuhi-abile:2026-11-04T00:00:00",
-          "title": "Draamateater pakub tööd turundusjuhi abile",
-          "datetime_str": "04.11.2026",
-          "iso_datetime": "2026-11-04T00:00:00",
-          "venue": null,
-          "ticket_url": "https://www.draamateater.ee/uudis/draamateater-pakub-tood-turundusjuhi-abile/",
-          "ticket_status": null,
-          "price_range": null
-        },
-        {
           "id": "draamateater:v-ikeses-saalis-esietendub-florian-zelleri-mets:2026-11-13T00:00:00",
           "title": "Väikeses saalis esietendub Florian Zelleri „Mets“",
           "datetime_str": "13.11.2026",
@@ -31,13 +21,23 @@
           "price_range": null
         },
         {
-          "id": "draamateater:m-ngukava:2026-11-30T00:00:00",
-          "title": "mäNguKava",
-          "datetime_str": "30.11",
-          "iso_datetime": "2026-11-30T00:00:00",
+          "id": "draamateater:noorte-htu-t-i-kokku-teatri-ja-spordimaailma:2026-12-01T00:00:00",
+          "title": "Noorteõhtu tõi kokku teatri- ja spordimaailma",
+          "datetime_str": "01.12.2026",
+          "iso_datetime": "2026-12-01T00:00:00",
           "venue": null,
-          "ticket_url": "https://www.piletimaailm.com/performances/153725/buy?lang=et",
-          "ticket_status": "available",
+          "ticket_url": "https://www.draamateater.ee/uudis/noorteohtu-toi-kokku-teatri-ja-spordimaailma/",
+          "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "draamateater:m-ngukava:2026-12-02T00:00:00",
+          "title": "mäNguKava",
+          "datetime_str": "02.12",
+          "iso_datetime": "2026-12-02T00:00:00",
+          "venue": null,
+          "ticket_url": "https://www.draamateater.ee/mangukava/",
+          "ticket_status": null,
           "price_range": null
         },
         {
