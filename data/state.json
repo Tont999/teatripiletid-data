@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:50:31+00:00",
+  "generated_at": "2026-12-08T15:15:05+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -31,23 +31,23 @@
           "price_range": null
         },
         {
-          "id": "draamateater:m-ngukava:2026-12-07T00:00:00",
-          "title": "mäNguKava",
-          "datetime_str": "07.12",
-          "iso_datetime": "2026-12-07T00:00:00",
+          "id": "draamateater:j-ulusahvri-programm-pakub-kohtumisi-ja-muusikat:2026-12-08T00:00:00",
+          "title": "Jõulusahvri programm pakub kohtumisi ja muusikat",
+          "datetime_str": "08.12.2026",
+          "iso_datetime": "2026-12-08T00:00:00",
           "venue": null,
-          "ticket_url": "https://www.piletimaailm.com/performances/155417/buy?lang=et",
-          "ticket_status": "available",
+          "ticket_url": "https://www.draamateater.ee/uudis/joulusahvri-programm-pakub-kohtumisi-ja-muusikat/",
+          "ticket_status": null,
           "price_range": null
         },
         {
-          "id": "draamateater:loe-edasi:2027-00-11T15:00:00",
-          "title": "Loe edasi",
-          "datetime_str": "11.00–15.00",
-          "iso_datetime": "2027-00-11T15:00:00",
+          "id": "draamateater:m-ngukava:2026-12-08T00:00:00",
+          "title": "mäNguKava",
+          "datetime_str": "08.12",
+          "iso_datetime": "2026-12-08T00:00:00",
           "venue": null,
-          "ticket_url": "https://www.draamateater.ee/uudis/joulusahver-tuleb-taas-3/",
-          "ticket_status": null,
+          "ticket_url": "https://www.piletimaailm.com/performances/155417/buy?lang=et",
+          "ticket_status": "available",
           "price_range": null
         }
       ]
@@ -60,16 +60,6 @@
       "scraped_ok": true,
       "error": null,
       "shows": [
-        {
-          "id": "linnateater:eve-mutso-p-lvis-helmi-tohvelmani-nimelise-auhinna:2026-10-06T00:00:00",
-          "title": "Eve Mutso pälvis Helmi Tohvelmani nimelise auhinna!",
-          "datetime_str": "06.10.2026",
-          "iso_datetime": "2026-10-06T00:00:00",
-          "venue": null,
-          "ticket_url": "https://linnateater.ee/eve-mutso-palvis-helmi-tohvelmani-nimelise-auhinna/",
-          "ticket_status": null,
-          "price_range": null
-        },
         {
           "id": "linnateater:t-itub-aasta-linnateatri-uue-maja-avamisest:2026-10-10T00:00:00",
           "title": "Täitub aasta Linnateatri uue maja avamisest!",
@@ -107,6 +97,16 @@
           "iso_datetime": "2026-12-02T00:00:00",
           "venue": null,
           "ticket_url": "https://linnateater.ee/algab-linnateatri-ja-fienta-koostoo/",
+          "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "linnateater:tule-linnateatri-sisehoovi-audiovisuaalsele-installatsioonil:2026-12-08T00:00:00",
+          "title": "Tule Linnateatri sisehoovi audiovisuaalsele installatsioonile!",
+          "datetime_str": "08.12.2026",
+          "iso_datetime": "2026-12-08T00:00:00",
+          "venue": null,
+          "ticket_url": "https://linnateater.ee/tule-linnateatri-sisehoovi-audiovisuaalsele-installatsioonile/",
           "ticket_status": null,
           "price_range": null
         },
