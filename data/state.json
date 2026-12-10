@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:42:48+00:00",
+  "generated_at": "2026-12-10T19:20:36+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -41,10 +41,10 @@
           "price_range": null
         },
         {
-          "id": "draamateater:m-ngukava:2026-12-10T00:00:00",
+          "id": "draamateater:m-ngukava:2026-12-11T00:00:00",
           "title": "mäNguKava",
-          "datetime_str": "10.12",
-          "iso_datetime": "2026-12-10T00:00:00",
+          "datetime_str": "11.12",
+          "iso_datetime": "2026-12-11T00:00:00",
           "venue": null,
           "ticket_url": "https://www.piletimaailm.com/performances/155417/buy?lang=et",
           "ticket_status": "available",
@@ -60,16 +60,6 @@
       "scraped_ok": true,
       "error": null,
       "shows": [
-        {
-          "id": "linnateater:t-itub-aasta-linnateatri-uue-maja-avamisest:2026-10-10T00:00:00",
-          "title": "Täitub aasta Linnateatri uue maja avamisest!",
-          "datetime_str": "10.10.2026",
-          "iso_datetime": "2026-10-10T00:00:00",
-          "venue": null,
-          "ticket_url": "https://linnateater.ee/taitub-aasta-linnateatri-uue-maja-avamisest/",
-          "ticket_status": null,
-          "price_range": null
-        },
         {
           "id": "linnateater:16-novembri-etendus-orvud-j-b-ra:2026-11-16T00:00:00",
           "title": "16. novembri etendus “Orvud” jääb ära!",
@@ -107,6 +97,16 @@
           "iso_datetime": "2026-12-08T00:00:00",
           "venue": null,
           "ticket_url": "https://linnateater.ee/tule-linnateatri-sisehoovi-audiovisuaalsele-installatsioonile/",
+          "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "linnateater:noorte-teatri-htu-tuleb-taas:2026-12-10T00:00:00",
+          "title": "Noorte teatriõhtu tuleb taas!",
+          "datetime_str": "10.12.2026",
+          "iso_datetime": "2026-12-10T00:00:00",
+          "venue": null,
+          "ticket_url": "https://linnateater.ee/noorte-teatriohtu-tuleb-taas/",
           "ticket_status": null,
           "price_range": null
         },
