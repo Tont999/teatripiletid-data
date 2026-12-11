@@ -1,18 +1,18 @@
-[2026-12-10T19:20:33+00:00] scraper v1.1.0 starting
-[2026-12-10T19:20:33+00:00] GET https://www.draamateater.ee/
-[2026-12-10T19:20:34+00:00]   -> 200, final url https://www.draamateater.ee/, 84379 bytes
-[2026-12-10T19:20:34+00:00]   kava candidates: ['https://www.draamateater.ee/repertuaar/', 'https://www.draamateater.ee/mangukava/', 'https://www.draamateater.ee/uudis/joulusahvri-programm-pakub-kohtumisi-ja-muusikat/', 'https://www.draamateater.ee/arhiiv/', 'https://www.draamateater.ee/lavastus/mets/', 'https://www.draamateater.ee/lavastus/tode-ja-oigus/']
-[2026-12-10T19:20:34+00:00] GET https://www.draamateater.ee/repertuaar/
-[2026-12-10T19:20:35+00:00]   -> 200, final url https://www.draamateater.ee/repertuaar/, 49876 bytes
-[2026-12-10T19:20:35+00:00]   draamateater: 0 candidate blocks, 0 leaves
-[2026-12-10T19:20:35+00:00]   draamateater: 8 candidate blocks, 4 leaves
-[2026-12-10T19:20:35+00:00] draamateater: 4 shows extracted from https://www.draamateater.ee/repertuaar/
-[2026-12-10T19:20:35+00:00] GET https://linnateater.ee/
-[2026-12-10T19:20:36+00:00]   -> 200, final url https://linnateater.ee/, 266531 bytes
-[2026-12-10T19:20:36+00:00]   kava candidates: ['https://linnateater.ee/mangukava/', 'https://linnateater.ee/lavastused/', 'http://linnateater.ee/lavastused/', 'https://linnateater.ee/arhiiv/', 'https://linnateater.ee/raamaturiiul-valjaanded/repertuaariraamat/', 'https://linnateater.ee/lavastused/oo/']
-[2026-12-10T19:20:36+00:00] GET https://linnateater.ee/mangukava/
-[2026-12-10T19:20:36+00:00]   -> 200, final url https://linnateater.ee/mangukava/, 216012 bytes
-[2026-12-10T19:20:36+00:00]   linnateater: 24 candidate blocks, 5 leaves
-[2026-12-10T19:20:36+00:00]   linnateater: 30 candidate blocks, 9 leaves
-[2026-12-10T19:20:36+00:00] linnateater: 6 shows extracted from https://linnateater.ee/mangukava/
-[2026-12-10T19:20:36+00:00] wrote data/state.json — draamateater=4 ok=True, linnateater=6 ok=True
+[2026-12-11T20:33:43+00:00] scraper v1.1.0 starting
+[2026-12-11T20:33:43+00:00] GET https://www.draamateater.ee/
+[2026-12-11T20:33:45+00:00]   -> 200, final url https://www.draamateater.ee/, 85992 bytes
+[2026-12-11T20:33:45+00:00]   kava candidates: ['https://www.draamateater.ee/repertuaar/', 'https://www.draamateater.ee/mangukava/', 'https://www.draamateater.ee/uudis/joulusahvri-programm-pakub-kohtumisi-ja-muusikat/', 'https://www.draamateater.ee/arhiiv/', 'https://www.draamateater.ee/lavastus/mets/', 'https://www.draamateater.ee/lavastus/tode-ja-oigus/']
+[2026-12-11T20:33:45+00:00] GET https://www.draamateater.ee/repertuaar/
+[2026-12-11T20:33:45+00:00]   -> 200, final url https://www.draamateater.ee/repertuaar/, 49876 bytes
+[2026-12-11T20:33:45+00:00]   draamateater: 0 candidate blocks, 0 leaves
+[2026-12-11T20:33:45+00:00]   draamateater: 8 candidate blocks, 4 leaves
+[2026-12-11T20:33:45+00:00] draamateater: 4 shows extracted from https://www.draamateater.ee/repertuaar/
+[2026-12-11T20:33:45+00:00] GET https://linnateater.ee/
+[2026-12-11T20:33:47+00:00]   -> 200, final url https://linnateater.ee/, 267814 bytes
+[2026-12-11T20:33:47+00:00]   kava candidates: ['https://linnateater.ee/mangukava/', 'https://linnateater.ee/lavastused/', 'http://linnateater.ee/lavastused/', 'https://linnateater.ee/arhiiv/', 'https://linnateater.ee/raamaturiiul-valjaanded/repertuaariraamat/', 'https://linnateater.ee/lavastused/oo/']
+[2026-12-11T20:33:47+00:00] GET https://linnateater.ee/mangukava/
+[2026-12-11T20:33:47+00:00]   -> 200, final url https://linnateater.ee/mangukava/, 217522 bytes
+[2026-12-11T20:33:47+00:00]   linnateater: 24 candidate blocks, 5 leaves
+[2026-12-11T20:33:47+00:00]   linnateater: 30 candidate blocks, 9 leaves
+[2026-12-11T20:33:47+00:00] linnateater: 6 shows extracted from https://linnateater.ee/mangukava/
+[2026-12-11T20:33:47+00:00] wrote data/state.json — draamateater=4 ok=True, linnateater=6 ok=True

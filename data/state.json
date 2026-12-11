@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:20:36+00:00",
+  "generated_at": "2026-12-11T20:33:47+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -10,16 +10,6 @@
       "scraped_ok": true,
       "error": null,
       "shows": [
-        {
-          "id": "draamateater:v-ikeses-saalis-esietendub-florian-zelleri-mets:2026-11-13T00:00:00",
-          "title": "Väikeses saalis esietendub Florian Zelleri „Mets“",
-          "datetime_str": "13.11.2026",
-          "iso_datetime": "2026-11-13T00:00:00",
-          "venue": null,
-          "ticket_url": "https://www.draamateater.ee/uudis/vaikeses-saalis-esietendub-florian-zelleri-mets/",
-          "ticket_status": null,
-          "price_range": null
-        },
         {
           "id": "draamateater:noorte-htu-t-i-kokku-teatri-ja-spordimaailma:2026-12-01T00:00:00",
           "title": "Noorteõhtu tõi kokku teatri- ja spordimaailma",
@@ -41,10 +31,20 @@
           "price_range": null
         },
         {
-          "id": "draamateater:m-ngukava:2026-12-11T00:00:00",
-          "title": "mäNguKava",
-          "datetime_str": "11.12",
+          "id": "draamateater:rahamaa-tuleb-kevadel-taas:2026-12-11T00:00:00",
+          "title": "„Rahamaa” tuleb kevadel taas",
+          "datetime_str": "11.12.2026",
           "iso_datetime": "2026-12-11T00:00:00",
+          "venue": null,
+          "ticket_url": "https://www.draamateater.ee/uudis/rahamaa-tuleb-taas-kevadel/",
+          "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "draamateater:m-ngukava:2026-12-12T00:00:00",
+          "title": "mäNguKava",
+          "datetime_str": "12.12",
+          "iso_datetime": "2026-12-12T00:00:00",
           "venue": null,
           "ticket_url": "https://www.piletimaailm.com/performances/155417/buy?lang=et",
           "ticket_status": "available",
