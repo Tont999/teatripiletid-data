@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T18:53:46+00:00",
+  "generated_at": "2026-12-14T20:31:11+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -41,13 +41,13 @@
           "price_range": null
         },
         {
-          "id": "draamateater:m-ngukava:2026-12-14T00:00:00",
+          "id": "draamateater:m-ngukava:2026-12-15T00:00:00",
           "title": "mäNguKava",
-          "datetime_str": "14.12",
-          "iso_datetime": "2026-12-14T00:00:00",
+          "datetime_str": "15.12",
+          "iso_datetime": "2026-12-15T00:00:00",
           "venue": null,
-          "ticket_url": "https://www.piletimaailm.com/performances/153940/buy?lang=et",
-          "ticket_status": "available",
+          "ticket_url": "https://www.draamateater.ee/mangukava/",
+          "ticket_status": null,
           "price_range": null
         }
       ]
