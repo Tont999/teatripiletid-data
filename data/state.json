@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:31:11+00:00",
+  "generated_at": "2026-12-16T00:04:54+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -10,16 +10,6 @@
       "scraped_ok": true,
       "error": null,
       "shows": [
-        {
-          "id": "draamateater:noorte-htu-t-i-kokku-teatri-ja-spordimaailma:2026-12-01T00:00:00",
-          "title": "Noorteõhtu tõi kokku teatri- ja spordimaailma",
-          "datetime_str": "01.12.2026",
-          "iso_datetime": "2026-12-01T00:00:00",
-          "venue": null,
-          "ticket_url": "https://www.draamateater.ee/uudis/noorteohtu-toi-kokku-teatri-ja-spordimaailma/",
-          "ticket_status": null,
-          "price_range": null
-        },
         {
           "id": "draamateater:j-ulusahvri-programm-pakub-kohtumisi-ja-muusikat:2026-12-08T00:00:00",
           "title": "Jõulusahvri programm pakub kohtumisi ja muusikat",
@@ -41,13 +31,23 @@
           "price_range": null
         },
         {
-          "id": "draamateater:m-ngukava:2026-12-15T00:00:00",
-          "title": "mäNguKava",
-          "datetime_str": "15.12",
+          "id": "draamateater:j-ulusahvris-koguti-noorte-heaks-7091-eurot:2026-12-15T00:00:00",
+          "title": "Jõulusahvris koguti noorte heaks 7091 eurot",
+          "datetime_str": "15.12.2026",
           "iso_datetime": "2026-12-15T00:00:00",
           "venue": null,
-          "ticket_url": "https://www.draamateater.ee/mangukava/",
+          "ticket_url": "https://www.draamateater.ee/uudis/joulusahvris-koguti-noorte-heaks-7091-eurot/",
           "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "draamateater:m-ngukava:2026-12-16T00:00:00",
+          "title": "mäNguKava",
+          "datetime_str": "16.12",
+          "iso_datetime": "2026-12-16T00:00:00",
+          "venue": null,
+          "ticket_url": "https://www.piletimaailm.com/performances/153675/buy?lang=et",
+          "ticket_status": "available",
           "price_range": null
         }
       ]
