@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T10:49:48+00:00",
+  "generated_at": "2026-12-18T10:23:38+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -41,12 +41,12 @@
           "price_range": null
         },
         {
-          "id": "draamateater:m-ngukava:2026-12-17T00:00:00",
+          "id": "draamateater:m-ngukava:2026-12-18T00:00:00",
           "title": "mäNguKava",
-          "datetime_str": "17.12",
-          "iso_datetime": "2026-12-17T00:00:00",
+          "datetime_str": "18.12",
+          "iso_datetime": "2026-12-18T00:00:00",
           "venue": null,
-          "ticket_url": "https://www.piletimaailm.com/performances/153676/buy?lang=et",
+          "ticket_url": "https://www.piletimaailm.com/performances/152980/buy?lang=et",
           "ticket_status": "available",
           "price_range": null
         }
@@ -107,6 +107,16 @@
           "iso_datetime": "2026-12-10T00:00:00",
           "venue": null,
           "ticket_url": "https://linnateater.ee/noorte-teatriohtu-tuleb-taas/",
+          "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "linnateater:17-detsembri-etendus-lest-hendusi-p-randa-alt-j-b-ra:2026-12-17T00:00:00",
+          "title": "17. detsembri etendus “Ülestähendusi põranda alt” jääb ära!",
+          "datetime_str": "17.12.2026",
+          "iso_datetime": "2026-12-17T00:00:00",
+          "venue": null,
+          "ticket_url": "https://linnateater.ee/17-detsembri-etendus-ulestahendusi-poranda-alt-jaab-ara/",
           "ticket_status": null,
           "price_range": null
         },
