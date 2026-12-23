@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:07:10+00:00",
+  "generated_at": "2026-12-23T11:15:13+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -10,16 +10,6 @@
       "scraped_ok": true,
       "error": null,
       "shows": [
-        {
-          "id": "draamateater:j-ulusahvri-programm-pakub-kohtumisi-ja-muusikat:2026-12-08T00:00:00",
-          "title": "Jõulusahvri programm pakub kohtumisi ja muusikat",
-          "datetime_str": "08.12.2026",
-          "iso_datetime": "2026-12-08T00:00:00",
-          "venue": null,
-          "ticket_url": "https://www.draamateater.ee/uudis/joulusahvri-programm-pakub-kohtumisi-ja-muusikat/",
-          "ticket_status": null,
-          "price_range": null
-        },
         {
           "id": "draamateater:rahamaa-tuleb-kevadel-taas:2026-12-11T00:00:00",
           "title": "„Rahamaa” tuleb kevadel taas",
@@ -37,6 +27,16 @@
           "iso_datetime": "2026-12-15T00:00:00",
           "venue": null,
           "ticket_url": "https://www.draamateater.ee/uudis/joulusahvris-koguti-noorte-heaks-7091-eurot/",
+          "ticket_status": null,
+          "price_range": null
+        },
+        {
+          "id": "draamateater:draamateater-jagas-kolleegipreemiaid-ja-v-ttis-kokku-l-ppeva:2026-12-22T00:00:00",
+          "title": "Draamateater jagas kolleegipreemiaid ja võttis kokku lõppeva teatriaasta",
+          "datetime_str": "22.12.2026",
+          "iso_datetime": "2026-12-22T00:00:00",
+          "venue": null,
+          "ticket_url": "https://www.draamateater.ee/uudis/draamateater-jagas-kolleegipreemiaid-ja-vottis-kokku-loppeva-teatriaasta/",
           "ticket_status": null,
           "price_range": null
         }
