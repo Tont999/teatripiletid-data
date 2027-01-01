@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:59:06+00:00",
+  "generated_at": "2027-01-01T12:17:28+00:00",
   "scraper_version": "1.1.0",
   "theaters": [
     {
@@ -111,10 +111,10 @@
           "price_range": null
         },
         {
-          "id": "linnateater:372-665-0800:2027-00-11T19:00:00",
+          "id": "linnateater:372-665-0800:2028-00-11T19:00:00",
           "title": "+372 665 0800",
           "datetime_str": "11.00–19.00",
-          "iso_datetime": "2027-00-11T19:00:00",
+          "iso_datetime": "2028-00-11T19:00:00",
           "venue": null,
           "ticket_url": "tel:+3726650800",
           "ticket_status": null,
